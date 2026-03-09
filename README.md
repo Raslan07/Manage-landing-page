@@ -31,7 +31,7 @@ Want to poke around the code and run it yourself? It's super easy:
 
 1. Clone the repo:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Raslan07/Manage-landing-page.git
    ```
 2. Move into the directory:
    ```bash
@@ -50,4 +50,3 @@ It should be running at `http://localhost:5173/`.
 
 ---
 
-If you happen to check out the code and have any feedback or notice something I could've done better, please let me know! Always trying to improve. Peace out! ✌️
