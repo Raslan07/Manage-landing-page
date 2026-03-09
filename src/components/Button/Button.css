@@ -1,0 +1,29 @@
+.btn {
+  border-radius: 50px;
+  padding: 12px 32px;
+  font-weight: var(--font-weight-bold);
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-orange);
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--primary-orange);
+  color: white;
+}
+
+.btn-primary:hover, .btn-primary:active {
+  background-color: var(--primary-orange-light);
+}
+
+.btn-inverted {
+  background-color: var(--neutral-gray-light);
+  color: var(--primary-orange);
+  box-shadow: none;
+}
+
+.btn-inverted:hover, .btn-inverted:active {
+  color: var(--primary-orange-light);
+}

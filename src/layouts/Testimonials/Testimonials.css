@@ -1,0 +1,76 @@
+.testimonials {
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  overflow: hidden; /* For the slider */
+}
+
+.testimonials h2 {
+  font-size: 2.5rem;
+  margin-bottom: 80px;
+}
+
+.testimonials-slider {
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 20px;
+  scrollbar-width: none; /* Firefox */
+}
+
+.testimonials-slider::-webkit-scrollbar {
+  display: none; /* Chrome */
+}
+
+.testimonials-track {
+  display: flex;
+  gap: 30px;
+  padding: 0 20px;
+  width: max-content;
+  /* Centering works best for desktop if we map out 3 cards */
+  margin: 0 auto;
+}
+
+.testimonial-card {
+  background-color: var(--neutral-gray-light);
+  padding: 40px;
+  border-radius: 8px;
+  width: 350px;
+  position: relative;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+}
+
+.testimonial-avatar {
+  width: 72px;
+  height: 72px;
+  position: absolute;
+  top: -36px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.testimonial-card h4 {
+  margin-top: 20px;
+  margin-bottom: 16px;
+  color: var(--primary-blue);
+  font-size: 1.1rem;
+}
+
+.testimonial-card p {
+  font-size: 0.95rem;
+}
+
+.testimonials-cta {
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  .testimonials h2 {
+    font-size: 2rem;
+    margin-bottom: 60px;
+  }
+  
+  .testimonial-card {
+    width: 300px;
+  }
+}

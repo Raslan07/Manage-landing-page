@@ -1,0 +1,21 @@
+:root {
+  /* Colors */
+  --primary-orange: hsl(12, 88%, 59%);
+  --primary-orange-light: hsl(12, 88%, 75%); /* Lighter shade for hover */
+  --primary-blue: hsl(228, 39%, 23%);
+
+  --neutral-gray-dark: hsl(233, 12%, 13%);
+  --neutral-gray-light: hsl(0, 0%, 98%);
+  /* Based on design, text colors */
+  --text-gray: hsl(227, 12%, 61%); 
+  --bg-orange-light: hsl(13, 100%, 96%);
+
+  /* Typography */
+  --font-family: 'Be Vietnam Pro', sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  /* Box Shadows */
+  --shadow-orange: 0 10px 15px -3px rgba(243, 96, 60, 0.4);
+}
